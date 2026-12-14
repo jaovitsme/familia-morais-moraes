@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>História &amp; Árvore da Família Morais / Moraes (1646–2026)</title>
+  <meta name="description" content="História genealógica e árvore interativa colaborativa da Família Morais / Moraes de Portugal a Viçosa do Ceará, desde o ancestral mais antigo conhecido (1646) até a geração atual." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="paper-pattern">
+
+  <!-- =================================================================== -->
+  <!-- TELA 1: BOAS-VINDAS E IDENTIFICAÇÃO DO FAMILIAR                     -->
+  <!-- =================================================================== -->
+  <section id="welcome-screen" class="welcome-screen">
+    <div class="welcome-card">
+      <header class="welcome-hero">
+        <p class="welcome-eyebrow">Portugal (1646) &bull; Ceará Colonial &bull; Juá dos Vieiras &bull; Viçosa do Ceará</p>
+        <h1 class="welcome-title">Família Morais &amp; Moraes</h1>
+        <p class="welcome-subtitle">
+          Uma viagem por mais de 350 anos de história, do ancestral mais antigo conhecido até hoje.
+          Escolha seu nome para ver cada parentesco a partir da sua perspectiva e ajudar a completar nossa memória.
+        </p>
+      </header>
+
+      <div class="welcome-body">
+        <label class="field-label" for="welcome-name-input">Quem é você na família? (digite seu nome ou escolha abaixo)</label>
+        <div class="welcome-input-row">
+          <input id="welcome-name-input" class="input" type="text" autocomplete="off" placeholder="Ex.: João Vítor, Tia Antônia, Raimundo, Isaías..." />
+          <button id="btn-welcome-enter" class="btn btn-primary" type="button">Entrar na História</button>
+        </div>
+        <p id="welcome-match-hint" class="welcome-hint"></p>
+
+        <!-- Cadastro rápido caso seja um familiar novo -->
+        <div id="welcome-new-box" class="welcome-new-box hidden">
+          <p class="field-label" style="margin-bottom:10px;">Novo familiar: complete os dados básicos para entrar na árvore</p>
+          <div class="form-grid-2">
+            <div>
+              <label class="field-label" for="welcome-gender">Sexo</label>
+              <select id="welcome-gender" class="select">
+                <option value="U">Não informar</option>
+                <option value="F">Feminino</option>
+                <option value="M">Masculino</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="welcome-birth">Nascimento (ano ou data)</label>
+              <input id="welcome-birth" class="input" type="text" placeholder="Ex.: 1985 ou 12/05/1985" />
+            </div>
+            <div>
+              <label class="field-label" for="welcome-father">Pai</label>
+              <select id="welcome-father" class="select"></select>
+            </div>
+            <div>
+              <label class="field-label" for="welcome-mother">Mãe</label>
+              <select id="welcome-mother" class="select"></select>
+            </div>
+            <div>
+              <label class="field-label" for="welcome-spouse">Cônjuge</label>
+              <select id="welcome-spouse" class="select"></select>
+            </div>
+            <div>
+              <label class="field-label" for="welcome-location">Cidade / Estado</label>
+              <input id="welcome-location" class="input" type="text" value="Viçosa do Ceará, CE" />
+            </div>
+          </div>
+        </div>
+
+        <div class="welcome-divider">
+          <span>Familiares cadastrados</span>
+          <span id="welcome-count">Carregando...</span>
+        </div>
+        <div id="welcome-people-grid" class="welcome-people-grid"></div>
+
+        <div class="welcome-footer-actions">
+          <button id="btn-enter-joao" class="btn btn-secondary btn-sm" type="button">Entrar pela perspectiva de João Vítor</button>
+          <button id="btn-welcome-sync" class="btn btn-ghost btn-sm" type="button">Configurar planilha compartilhada</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- TELA 2: APLICAÇÃO PRINCIPAL (HISTÓRIA + ÁRVORE + EDIÇÃO)            -->
+  <!-- =================================================================== -->
+  <div id="app-shell" class="hidden">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-block">
+          <div class="brand-crest" aria-hidden="true">M</div>
+          <div>
+            <h1 class="brand-title">Família Morais / Moraes</h1>
+            <p class="brand-sub">Vendo como: <strong id="active-person-label">João Vítor</strong> &middot; <button id="btn-switch-person" class="rel-link" type="button">Trocar pessoa</button></p>
+          </div>
+        </div>
+
+        <nav class="nav-tabs" aria-label="Modos de visualização">
+          <button class="nav-tab active" data-view="story" type="button">História &amp; Gerações</button>
+          <button class="nav-tab" data-view="tree" type="button">Árvore Visual</button>
+          <button class="nav-tab" data-view="insights" type="button">Morais/Moraes &amp; Revisões</button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button id="btn-add-person" class="btn btn-amber btn-sm" type="button">+ Adicionar Familiar</button>
+          <button id="btn-open-sync" class="sync-pill" type="button" title="Sincronização compartilhada entre familiares">
+            <span id="sync-dot" class="sync-dot"></span>
+            <span id="sync-status-label">Modo local</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <!-- VISÃO 1: HISTÓRIA COMO ÁRVORE (ANCESTRAL 0 -> GERAÇÃO ATUAL) -->
+      <section id="view-story">
+        <div class="story-hero">
+          <div>
+            <p class="welcome-eyebrow">Crônica Viva da Família (1646 até hoje)</p>
+            <h2>Do Porto a Juá dos Vieiras: a árvore contada como história</h2>
+            <p>
+              Comece pelos ancestrais mais antigos conhecidos no século XVII e percorra geração por geração até os dias de hoje.
+              Clique em qualquer parente para saltar pela linhagem, ampliar fotos ou clicar em <strong>Editar</strong> para atualizar datas, histórias e novos familiares.
+            </p>
+          </div>
+          <div class="hero-stats" id="hero-stats"></div>
+        </div>
+
+        <div class="filter-bar">
+          <input id="story-search" class="input" type="search" placeholder="Buscar por nome, cidade, ano, história ou código FamilySearch..." />
+          <select id="story-branch-filter" class="select" aria-label="Filtrar por ramo">
+            <option value="all">Todos os ramos</option>
+          </select>
+          <select id="story-spelling-filter" class="select" aria-label="Filtrar por grafia">
+            <option value="all">Todas as grafias</option>
+            <option value="Morais">Apenas Morais</option>
+            <option value="Moraes">Apenas Moraes</option>
+            <option value="divergencia">Com alternância Morais/Moraes</option>
+            <option value="uncertain">A confirmar / Em revisão</option>
+          </select>
+        </div>
+
+        <div id="chapter-jump-strip" class="chapter-jump-strip" aria-label="Ir para geração"></div>
+        <div id="timeline-container" class="timeline-wrapper"></div>
+      </section>
+
+      <!-- VISÃO 2: ÁRVORE VISUAL INTERATIVA (MAPA SVG COMPLETO) -->
+      <section id="view-tree" class="hidden">
+        <div class="tree-toolbar">
+          <div>
+            <strong>Mapa Genealógico Completo (Ancestral 0 no topo &rarr; Geração atual na base)</strong>
+            <div style="font-size:0.8rem;color:var(--ink-muted);">Clique em qualquer cartão para ver detalhes ou editar. Arraste ou role para explorar os séculos.</div>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            <button id="btn-tree-center" class="btn btn-secondary btn-sm" type="button">Centralizar em mim</button>
+            <button id="btn-zoom-out" class="btn btn-secondary btn-sm" type="button">&minus;</button>
+            <span id="zoom-label" style="font-size:0.82rem;font-weight:700;min-width:46px;text-align:center;">100%</span>
+            <button id="btn-zoom-in" class="btn btn-secondary btn-sm" type="button">+</button>
+            <button id="btn-zoom-reset" class="btn btn-ghost btn-sm" type="button">100%</button>
+          </div>
+        </div>
+        <div id="tree-stage-shell" class="tree-stage-shell paper-pattern">
+          <div id="tree-stage" class="tree-stage">
+            <svg id="tree-svg" class="tree-svg"></svg>
+            <div id="tree-nodes"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISÃO 3: CURIOSIDADES, CARTÓRIOS & COLABORAÇÃO -->
+      <section id="view-insights" class="hidden">
+        <div class="insights-grid">
+          <article class="info-panel">
+            <h3>Por que temos Morais e Moraes na mesma família?</h3>
+            <p style="font-size:0.9rem;color:var(--ink-muted);margin-top:0;">
+              Nos cartórios do interior do Ceará no século XX, o escrivão frequentemente grafava o mesmo sobrenome ora com <strong>i</strong>, ora com <strong>e</strong>.
+              Entre os 8 filhos de Raimundo Domingues de Sousa e Maria Raimunda de Moraes, 5 foram registrados como <strong>Morais</strong> e 3 como <strong>Moraes</strong>.
+            </p>
+            <ul id="spelling-shifts-list" class="info-list"></ul>
+          </article>
+
+          <article class="info-panel">
+            <h3>O reencontro dos dois lados (Duplo Parentesco)</h3>
+            <p style="font-size:0.9rem;color:var(--ink-muted);margin-top:0;">
+              <strong>Isaías Raimundo de Morais</strong> (avô paterno de João Vítor) e <strong>Ana Maria de Morais</strong> (bisavó materna) eram irmãos.
+              Por isso, Raimundo Carvalho de Moraes e Maria Vieira da Silva são primos-irmãos, e toda a linha antiga de Portugal (1646) e do Ceará colonial chega aos filhos de Raimundo e Osmarina pelos dois lados.
+            </p>
+            <div style="padding:12px;border-radius:12px;background:var(--plum-soft);color:var(--plum);font-size:0.84rem;font-weight:600;margin-top:12px;">
+              Raimundo Domingues + Maria Raimunda &rarr; Isaías &amp; Ana Maria &rarr; Raimundo Carvalho + Osmarina (filha de Maria Vieira) &rarr; João Vítor &amp; Heloise.
+            </div>
+          </article>
+
+          <article class="info-panel">
+            <h3>Pontos aguardando ajuda da família</h3>
+            <p style="font-size:0.9rem;color:var(--ink-muted);margin-top:0;">
+              Qualquer familiar que saiba confirmar datas ou vínculos pode clicar abaixo para editar diretamente.
+            </p>
+            <div id="pending-review-list" style="display:flex;flex-direction:column;gap:8px;margin-top:10px;"></div>
+          </article>
+
+          <article class="info-panel">
+            <h3>Alterações feitas nesta sessão</h3>
+            <p style="font-size:0.9rem;color:var(--ink-muted);margin-top:0;">
+              Todas as mudanças ficam salvas automaticamente aqui. Se a planilha compartilhada estiver ativa, elas sobem para toda a família na hora; se não, envie o resumo no WhatsApp.
+            </p>
+            <div id="session-changelog" style="margin-top:10px;"></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
+              <button id="btn-share-whatsapp" class="btn btn-primary btn-sm" type="button">Enviar alterações pelo WhatsApp</button>
+              <button id="btn-insights-sync" class="btn btn-secondary btn-sm" type="button">Abrir sincronização</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- =================================================================== -->
+  <!-- GAVETA LATERAL: DETALHES, EDIÇÃO E CADASTRO DE FAMILIAR             -->
+  <!-- =================================================================== -->
+  <div id="editor-overlay" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="editor-title">
+    <div class="drawer">
+      <div class="drawer-header">
+        <div>
+          <h3 id="editor-title">Editar Familiar</h3>
+          <p id="editor-kinship-subtitle" style="margin:3px 0 0;font-size:0.8rem;color:#fde68a;"></p>
+        </div>
+        <button id="btn-close-editor" class="btn btn-ghost btn-sm" style="color:#fff;" type="button">Fechar &times;</button>
+      </div>
+
+      <form id="editor-form" class="drawer-body">
+        <div class="photo-preview-row">
+          <img id="edit-photo-preview" class="photo-preview-img hidden" alt="Prévia da foto de perfil" />
+          <div id="edit-photo-placeholder" class="avatar-md">?</div>
+          <div style="flex:1;min-width:0;">
+            <label class="field-label" for="edit-photo-file">Foto de perfil (opcional)</label>
+            <input id="edit-photo-file" type="file" accept="image/*" style="font-size:0.8rem;max-width:100%;" />
+            <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap;">
+              <input id="edit-photo-url" class="input" type="text" placeholder="Ou cole URL / caminho da foto" style="padding:7px 10px;font-size:0.8rem;flex:1;" />
+              <button id="btn-clear-photo" class="btn btn-ghost btn-sm" type="button">Remover</button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <label class="field-label" for="edit-name">Nome completo *</label>
+          <input id="edit-name" class="input" type="text" required />
+        </div>
+
+        <div class="form-grid-2">
+          <div>
+            <label class="field-label" for="edit-gender">Sexo</label>
+            <select id="edit-gender" class="select">
+              <option value="M">Masculino</option>
+              <option value="F">Feminino</option>
+              <option value="U">Não informado</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="edit-spelling">Grafia do sobrenome</label>
+            <select id="edit-spelling" class="select">
+              <option value="Morais">Morais</option>
+              <option value="Moraes">Moraes</option>
+              <option value="Outro">Outro</option>
+              <option value="Ambos">Ambos (Morais / Moraes)</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="edit-birth">Nascimento (AAAA ou DD/MM/AAAA)</label>
+            <input id="edit-birth" class="input" type="text" placeholder="Ex.: 24/11/1924 ou 1977" />
+          </div>
+          <div>
+            <label class="field-label" for="edit-death">Falecimento (se aplicável)</label>
+            <input id="edit-death" class="input" type="text" placeholder="Ex.: 2011 ou 29/06/1950" />
+          </div>
+        </div>
+
+        <div>
+          <label class="field-label" for="edit-location">Localidade (cidade / estado / país)</label>
+          <input id="edit-location" class="input" type="text" placeholder="Ex.: Juá dos Vieiras, Viçosa do Ceará, CE" />
+        </div>
+
+        <div class="form-grid-2">
+          <div>
+            <label class="field-label" for="edit-father">Pai</label>
+            <select id="edit-father" class="select"></select>
+          </div>
+          <div>
+            <label class="field-label" for="edit-mother">Mãe</label>
+            <select id="edit-mother" class="select"></select>
+          </div>
+          <div>
+            <label class="field-label" for="edit-spouse">Cônjuge principal</label>
+            <select id="edit-spouse" class="select"></select>
+          </div>
+          <div>
+            <label class="field-label" for="edit-spouse2">Outro casamento (se houver)</label>
+            <select id="edit-spouse2" class="select"></select>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div>
+            <label class="field-label" for="edit-status">Situação dos dados</label>
+            <select id="edit-status" class="select">
+              <option value="confirmado">Confirmado</option>
+              <option value="a_confirmar">A confirmar / Em revisão</option>
+              <option value="sugerido_familysearch">Sugerido (FamilySearch)</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="edit-fsid">Código FamilySearch (opcional)</label>
+            <input id="edit-fsid" class="input" type="text" placeholder="Ex.: GTR6-7DM" />
+          </div>
+        </div>
+
+        <div>
+          <label class="field-label" for="edit-source">Fonte da informação</label>
+          <input id="edit-source" class="input" type="text" placeholder="Ex.: Família, Rascunho Tia Antônia, Certidão civil" />
+        </div>
+
+        <div>
+          <label class="field-label" for="edit-notes">Histórias, profissão e observações</label>
+          <textarea id="edit-notes" class="textarea" placeholder="Conte profissão, apelidos, histórias da família, detalhes de cartório..."></textarea>
+        </div>
+      </form>
+
+      <div class="drawer-footer">
+        <button id="btn-delete-person" class="btn btn-danger btn-sm" type="button">Excluir</button>
+        <div style="display:flex;gap:8px;">
+          <button id="btn-cancel-editor" class="btn btn-secondary btn-sm" type="button">Cancelar</button>
+          <button id="btn-save-person" class="btn btn-primary btn-sm" type="button">Salvar Alterações</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================== -->
+  <!-- MODAL: SINCRONIZAÇÃO COLABORATIVA E BACKUP                          -->
+  <!-- =================================================================== -->
+  <div id="sync-overlay" class="overlay centered hidden" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="sync-modal-title">Edição Compartilhada &amp; Backup da Família</h3>
+        <button id="btn-close-sync" class="btn btn-ghost btn-sm" style="color:#fff;" type="button">Fechar &times;</button>
+      </div>
+      <div class="modal-body">
+        <div style="padding:14px;border-radius:14px;background:var(--forest-soft);border:1px solid #bdd6c8;">
+          <p style="margin:0 0 6px;font-weight:800;color:var(--forest);font-size:0.92rem;">1. Sincronização em tempo real (Google Sheets + Apps Script)</p>
+          <p style="margin:0 0 10px;font-size:0.82rem;color:#2b473b;">
+            Quando conectada a uma planilha do Google Sheets via Apps Script, toda edição ou novo familiar cadastrado por qualquer parente fica salvo na nuvem e aparece automaticamente para todos.
+          </p>
+          <label class="field-label" for="sync-api-url">URL do App da Web (termina em /exec)</label>
+          <input id="sync-api-url" class="input" type="url" placeholder="https://script.google.com/macros/s/.../exec" />
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+            <button id="btn-connect-api" class="btn btn-primary btn-sm" type="button">Conectar &amp; Sincronizar</button>
+            <button id="btn-seed-api" class="btn btn-amber btn-sm" type="button">Enviar base completa para planilha</button>
+            <button id="btn-copy-family-link" class="btn btn-secondary btn-sm" type="button">Copiar link já conectado</button>
+            <button id="btn-disconnect-api" class="btn btn-ghost btn-sm hidden" type="button">Desconectar</button>
+          </div>
+        </div>
+
+        <div style="padding:14px;border-radius:14px;background:var(--bg);border:1px solid var(--border);">
+          <p style="margin:0 0 6px;font-weight:800;color:var(--ink);font-size:0.92rem;">2. Leitura via CSV publicado do Google Sheets (opcional)</p>
+          <input id="sync-csv-url" class="input" type="url" placeholder="https://docs.google.com/spreadsheets/d/.../pub?output=csv" />
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
+            <button id="btn-load-csv" class="btn btn-secondary btn-sm" type="button">Carregar CSV da planilha</button>
+          </div>
+        </div>
+
+        <div style="padding:14px;border-radius:14px;background:var(--bg);border:1px solid var(--border);">
+          <p style="margin:0 0 8px;font-weight:800;color:var(--ink);font-size:0.92rem;">3. Arquivos locais &amp; envio pelo WhatsApp</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button id="btn-modal-whatsapp" class="btn btn-primary btn-sm" type="button">Enviar alterações no WhatsApp</button>
+            <button id="btn-export-json" class="btn btn-secondary btn-sm" type="button">Baixar JSON</button>
+            <button id="btn-export-csv" class="btn btn-secondary btn-sm" type="button">Baixar CSV</button>
+            <label class="btn btn-secondary btn-sm" style="cursor:pointer;">
+              Importar JSON
+              <input id="input-import-json" type="file" accept=".json,application/json" class="hidden" />
+            </label>
+            <button id="btn-reset-official" class="btn btn-danger btn-sm" type="button">Restaurar base oficial</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX DE FOTO -->
+  <div id="lightbox-overlay" class="overlay centered hidden" role="dialog" aria-modal="true">
+    <div style="display:flex;flex-direction:column;align-items:center;">
+      <img id="lightbox-img" class="lightbox-img" alt="Foto ampliada" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+      <button id="btn-close-lightbox" class="btn btn-secondary btn-sm" type="button">Fechar</button>
+    </div>
+  </div>
+
+  <!-- MODAL DE CONFIRMAÇÃO -->
+  <div id="confirm-overlay" class="overlay centered hidden" role="dialog" aria-modal="true">
+    <div class="modal-box" style="max-width:440px;">
+      <div class="modal-header">
+        <h3 id="confirm-title">Confirmar ação</h3>
+      </div>
+      <div class="modal-body">
+        <p id="confirm-message" style="margin:0;font-size:0.94rem;"></p>
+      </div>
+      <div class="modal-footer">
+        <button id="btn-confirm-no" class="btn btn-secondary btn-sm" type="button">Cancelar</button>
+        <button id="btn-confirm-yes" class="btn btn-danger btn-sm" type="button">Confirmar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
