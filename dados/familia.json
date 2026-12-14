@@ -1207,6 +1207,34 @@
         "ordem_ancestral":  43,
         "generation":  5,
         "generationLabel":  "Geração 5 — Chegada à Serra da Ibiapaba e tronco Vieira Passos (1802)",
+        "id":  "jose_francisco_silva",
+        "name":  "José Francisco da Silva",
+        "gender":  "M",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "c. 1830",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  null,
+        "motherId":  null,
+        "spouseId":  "maria_feliciana_conceicao",
+        "spouseIds":  [
+                          "maria_feliciana_conceicao"
+                      ],
+        "branch":  "Troncos Ancestrais (Portugal / Ceará Colonial / Viçosa)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "FamilySearch (ancestral de P9NZ-Y1T)",
+        "familysearch_id":  "PHWB-GST",
+        "photo":  null,
+        "notes":  "Pai de Raimunda Francisca da Silva (trisavô paterno e tetravô materno de João Vítor; estimado 56 anos em 1886 no FamilySearch)."
+    },
+    {
+        "ordem_ancestral":  44,
+        "generation":  5,
+        "generationLabel":  "Geração 5 — Chegada à Serra da Ibiapaba e tronco Vieira Passos (1802)",
         "id":  "benedicta_vieira_souza",
         "name":  "Benedicta Vieira de Souza",
         "gender":  "F",
@@ -1232,7 +1260,7 @@
         "notes":  "Avó paterna de Raimundo Domingues de Sousa; mãe de Joaquim Vieira Passos."
     },
     {
-        "ordem_ancestral":  44,
+        "ordem_ancestral":  45,
         "generation":  5,
         "generationLabel":  "Geração 5 — Chegada à Serra da Ibiapaba e tronco Vieira Passos (1802)",
         "id":  "ignacio_gomes_oliveira",
@@ -1260,7 +1288,7 @@
         "notes":  "Avô materno de Raimundo Domingues de Sousa; pai de Josefa Gomes de Oliveira."
     },
     {
-        "ordem_ancestral":  45,
+        "ordem_ancestral":  46,
         "generation":  5,
         "generationLabel":  "Geração 5 — Chegada à Serra da Ibiapaba e tronco Vieira Passos (1802)",
         "id":  "jose_vieira_passos",
@@ -1288,7 +1316,7 @@
         "notes":  "Pai de Manoel Vieira Passos (cadastrado no FamilySearch e vinculado à certidão civil de óbito 6RT8-5KPQ de 1976 no Ceará)."
     },
     {
-        "ordem_ancestral":  46,
+        "ordem_ancestral":  47,
         "generation":  5,
         "generationLabel":  "Geração 5 — Chegada à Serra da Ibiapaba e tronco Vieira Passos (1802)",
         "id":  "maria_cassiana_jesus",
@@ -1316,7 +1344,35 @@
         "notes":  "Mãe de Manoel Vieira Passos (cadastrada no FamilySearch com nome alternativo \u0027Mana Cassiana de Jesus\u0027 conforme indexação de 6RT8-5KPQ)."
     },
     {
-        "ordem_ancestral":  47,
+        "ordem_ancestral":  48,
+        "generation":  5,
+        "generationLabel":  "Geração 5 — Chegada à Serra da Ibiapaba e tronco Vieira Passos (1802)",
+        "id":  "maria_feliciana_conceicao",
+        "name":  "Maria Feliciana da Conceição",
+        "gender":  "F",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "1885",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  null,
+        "motherId":  null,
+        "spouseId":  "jose_francisco_silva",
+        "spouseIds":  [
+                          "jose_francisco_silva"
+                      ],
+        "branch":  "Troncos Ancestrais (Portugal / Ceará Colonial / Viçosa)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "FamilySearch (ancestral de P9NZ-Y1T)",
+        "familysearch_id":  "PHWB-YMV",
+        "photo":  null,
+        "notes":  "Mãe de Raimunda Francisca da Silva (falecida em 1885 em Viçosa do Ceará, CE)."
+    },
+    {
+        "ordem_ancestral":  49,
         "generation":  5,
         "generationLabel":  "Geração 5 — Chegada à Serra da Ibiapaba e tronco Vieira Passos (1802)",
         "id":  "senhorinha_maria_silva",
@@ -1344,7 +1400,7 @@
         "notes":  "Avó materna de Raimundo Domingues de Sousa; mãe de Josefa Gomes de Oliveira."
     },
     {
-        "ordem_ancestral":  48,
+        "ordem_ancestral":  50,
         "generation":  6,
         "generationLabel":  "Geração 6 — Raízes em Viçosa do Ceará (1841–1900)",
         "id":  "josefa_gomes_oliveira",
@@ -1366,13 +1422,13 @@
         "uncertain":  false,
         "status_confirmacao":  "confirmado",
         "nivel_confianca":  "alto",
-        "fonte":  "Família + FamilySearch (certidão 6VWR-5M4D)",
+        "fonte":  "Família + FamilySearch (certidão 6VWR-5M46; inventário Viçosa 1900)",
         "familysearch_id":  "KDS6-M4M",
         "photo":  null,
-        "notes":  "Mãe de Raimundo Domingues de Sousa (também citada como Josefa Vieira Passos na certidão 6VWR-5M4D)."
+        "notes":  "Esposa de Joaquim Vieira Passos (já falecida no Inventário de Ignácio Gomes de Oliveira em 1900, onde deixou 12 filhos nascidos entre c. 1864 e 1877). Citada como Josefa Vieira Passos na certidão de Filomena (6VWR-5M46); maternidade biológica de Raimundo Domingues (1879) em investigação documental."
     },
     {
-        "ordem_ancestral":  49,
+        "ordem_ancestral":  51,
         "generation":  6,
         "generationLabel":  "Geração 6 — Raízes em Viçosa do Ceará (1841–1900)",
         "id":  "joaquim_vieira_passos",
@@ -1380,7 +1436,7 @@
         "gender":  "M",
         "spelling":  "Outro",
         "cartorio_divergencia":  false,
-        "birth":  "1845",
+        "birth":  "05/10/1845",
         "death":  "",
         "location":  "Viçosa do Ceará, CE",
         "fatherId":  "joao_vieira_passos_1802",
@@ -1394,13 +1450,41 @@
         "uncertain":  false,
         "status_confirmacao":  "confirmado",
         "nivel_confianca":  "alto",
-        "fonte":  "Família + FamilySearch (certidão 6VWR-5M4D)",
+        "fonte":  "Família + FamilySearch (batismo 1846; inventário Viçosa 1900; certidão 6VWR-5M46)",
         "familysearch_id":  "K85P-MGD",
         "photo":  null,
-        "notes":  "Pai de Raimundo Domingues de Sousa (confirmado pelo usuário e certidão civil 6VWR-5M4D; 14 filhos no FamilySearch)."
+        "notes":  "Pai de Raimundo Domingues de Sousa (confirmado na certidão 6VWR-5M46). Vivo em dezembro de 1900 no Inventário de Ignácio Gomes de Oliveira (Viçosa do Ceará), onde constam 12 filhos do seu casamento com Josefa Gomes de Oliveira (nasc. c. 1864–1877)."
     },
     {
-        "ordem_ancestral":  50,
+        "ordem_ancestral":  52,
+        "generation":  6,
+        "generationLabel":  "Geração 6 — Raízes em Viçosa do Ceará (1841–1900)",
+        "id":  "raimunda_francisca_silva",
+        "name":  "Raimunda Francisca da Silva",
+        "gender":  "F",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "c. 1856",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  "jose_francisco_silva",
+        "motherId":  "maria_feliciana_conceicao",
+        "spouseId":  "joao_morais",
+        "spouseIds":  [
+                          "joao_morais"
+                      ],
+        "branch":  "Troncos Ancestrais (Portugal / Ceará Colonial / Viçosa)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "FamilySearch (5 fontes civis - P9NZ-Y1T)",
+        "familysearch_id":  "P9NZ-Y1T",
+        "photo":  null,
+        "notes":  "Mãe de Maria Raimunda de Moraes (esposa de João Vieira de Moraes; também citada como Raimunda Vieira da Silva na certidão 6VWR-5M46). Nascida c. 1856 em Viçosa do Ceará."
+    },
+    {
+        "ordem_ancestral":  53,
         "generation":  6,
         "generationLabel":  "Geração 6 — Raízes em Viçosa do Ceará (1841–1900)",
         "id":  "manoel_vieira_passos",
@@ -1428,35 +1512,35 @@
         "notes":  "Pai de Vitória Alves Vieira. Óbito civil 6RT8-5KPQ anexado (1900-1976, 76 anos, trabalhador, Ceará; \u0027Paraíba\u0027 no índice foi ignorado por provável erro de leitura automática)."
     },
     {
-        "ordem_ancestral":  51,
+        "ordem_ancestral":  54,
         "generation":  6,
         "generationLabel":  "Geração 6 — Raízes em Viçosa do Ceará (1841–1900)",
         "id":  "joao_morais",
-        "name":  "João de Morais",
+        "name":  "João Vieira de Moraes",
         "gender":  "M",
-        "spelling":  "Morais",
+        "spelling":  "Moraes",
         "cartorio_divergencia":  false,
         "birth":  "",
         "death":  "",
-        "location":  "",
+        "location":  "Viçosa do Ceará, CE",
         "fatherId":  null,
         "motherId":  null,
-        "spouseId":  null,
+        "spouseId":  "raimunda_francisca_silva",
         "spouseIds":  [
-
+                          "raimunda_francisca_silva"
                       ],
         "branch":  "Troncos Ancestrais (Portugal / Ceará Colonial / Viçosa)",
         "dualLineageNote":  null,
-        "uncertain":  true,
-        "status_confirmacao":  "a_confirmar",
-        "nivel_confianca":  "medio",
-        "fonte":  "Rascunho Tia Antônia",
-        "familysearch_id":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (Tia Antônia + Assis Brandão) + FamilySearch (4 fontes civis)",
+        "familysearch_id":  "P9N8-D56",
         "photo":  null,
-        "notes":  "Marcado com \"?\" no rascunho; forte correspondência com 4-5 fontes civis no FamilySearch: João Vieira de Moraes (P9N8-D56) e Raimunda Francisca da Silva (P9NZ-Y1T, c. 1856, filha de José Francisco da Silva PHWB-GST e Maria Feliciana da Conceição PHWB-YMV). Aguardando confirmação do usuário."
+        "notes":  "Pai de Maria Raimunda de Moraes; origem do sobrenome Morais/Moraes na família (confirmado por Assis Brandão e 4 certidões civis no FamilySearch, incluindo o nascimento de Filomena 6VWR-5M46). Também pai de Francisca Chrispimiana de Moraes (1880–1939) e Porfírio Anacleto de Moraes (1886–1954)."
     },
     {
-        "ordem_ancestral":  52,
+        "ordem_ancestral":  55,
         "generation":  6,
         "generationLabel":  "Geração 6 — Raízes em Viçosa do Ceará (1841–1900)",
         "id":  "maria_alves_vieira",
@@ -1484,7 +1568,7 @@
         "notes":  "Mãe de Vitória Alves Vieira; esposa de Manoel Vieira Passos confirmada na certidão de óbito 6RT8-5KPQ (1976)."
     },
     {
-        "ordem_ancestral":  53,
+        "ordem_ancestral":  56,
         "generation":  6,
         "generationLabel":  "Geração 6 — Raízes em Viçosa do Ceará (1841–1900)",
         "id":  "maria_antonia_conceicao",
@@ -1512,7 +1596,7 @@
         "notes":  "Mãe de João Raimundo de Carvalho (adicionada ao FamilySearch)."
     },
     {
-        "ordem_ancestral":  54,
+        "ordem_ancestral":  57,
         "generation":  6,
         "generationLabel":  "Geração 6 — Raízes em Viçosa do Ceará (1841–1900)",
         "id":  "raimundo_martins",
@@ -1540,7 +1624,7 @@
         "notes":  "Pai de João Raimundo de Carvalho (adicionado ao FamilySearch)."
     },
     {
-        "ordem_ancestral":  55,
+        "ordem_ancestral":  58,
         "generation":  7,
         "generationLabel":  "Geração 7 — Bisavós paternos e trisavós maternos (Juá dos Vieiras, 1879–1950)",
         "id":  "raimundo_domingos",
@@ -1565,10 +1649,10 @@
         "fonte":  "Família + FamilySearch (unificado PJT4-C96 -\u003e LYG1-5R2)",
         "familysearch_id":  "LYG1-5R2",
         "photo":  null,
-        "notes":  "Unificado no FamilySearch (PJT4-C96 -\u003e LYG1-5R2, 11 fontes, agricultor). Datas 21/02/1879-29/06/1950 preservadas da Tia Antônia; pais confirmados pela família e certidão 6VWR-5M4D: Joaquim Vieira Passos e Josefa Gomes de Oliveira."
+        "notes":  "Unificado no FamilySearch (LYG1-5R2, 11 fontes, agricultor). Sem sobrenome Morais (que veio da esposa Maria Raimunda). Na certidão de Filomena (6VWR-5M46) constam Joaquim Vieira Passos e Josefa Vieira Passos como avós paternos, mas no Inventário de Ignácio Gomes de Oliveira (Viçosa, 1900) Josefa deixou 12 filhos (1864–1877) sem citar Raimundo (1879) — maternidade biológica em investigação (possível 2ª união ou filho natural de Joaquim)."
     },
     {
-        "ordem_ancestral":  56,
+        "ordem_ancestral":  59,
         "generation":  7,
         "generationLabel":  "Geração 7 — Bisavós paternos e trisavós maternos (Juá dos Vieiras, 1879–1950)",
         "id":  "joao_raimundo_carvalho",
@@ -1596,19 +1680,19 @@
         "notes":  "Pai de Terezinha Vieira de Carvalho (adicionado ao FamilySearch)."
     },
     {
-        "ordem_ancestral":  57,
+        "ordem_ancestral":  60,
         "generation":  7,
         "generationLabel":  "Geração 7 — Bisavós paternos e trisavós maternos (Juá dos Vieiras, 1879–1950)",
         "id":  "maria_raimunda_moraes",
         "name":  "Maria Raimunda de Moraes",
         "gender":  "F",
         "spelling":  "Moraes",
-        "cartorio_divergencia":  true,
+        "cartorio_divergencia":  false,
         "birth":  "",
         "death":  "",
         "location":  "Juá dos Vieiras, Viçosa do Ceará, CE",
         "fatherId":  "joao_morais",
-        "motherId":  null,
+        "motherId":  "raimunda_francisca_silva",
         "spouseId":  "raimundo_domingos",
         "spouseIds":  [
                           "raimundo_domingos"
@@ -1618,13 +1702,13 @@
         "uncertain":  false,
         "status_confirmacao":  "confirmado",
         "nivel_confianca":  "alto",
-        "fonte":  "Rascunho Tia Antônia + FamilySearch",
+        "fonte":  "Família (Tia Antônia + Assis Brandão) + FamilySearch (11 fontes)",
         "familysearch_id":  "G3ZV-4NW",
         "photo":  null,
-        "notes":  "Perfil no FamilySearch com 11 fontes e 2 recordações (G3ZV-4NW, Juá dos Vieiras, Viçosa do Ceará). Pais aguardando confirmação do usuário."
+        "notes":  "Perfil no FamilySearch com 11 fontes e 2 recordações (G3ZV-4NW, Juá dos Vieiras, Viçosa do Ceará). Filha de João Vieira de Moraes (P9N8-D56) e Raimunda Francisca da Silva (P9NZ-Y1T); origem do sobrenome Morais/Moraes nos descendentes."
     },
     {
-        "ordem_ancestral":  58,
+        "ordem_ancestral":  61,
         "generation":  7,
         "generationLabel":  "Geração 7 — Bisavós paternos e trisavós maternos (Juá dos Vieiras, 1879–1950)",
         "id":  "vitoria_alves_vieira",
@@ -1652,7 +1736,7 @@
         "notes":  "Mãe de Terezinha Vieira de Carvalho (adicionada ao FamilySearch)."
     },
     {
-        "ordem_ancestral":  59,
+        "ordem_ancestral":  62,
         "generation":  8,
         "generationLabel":  "Geração 8 — Avós paternos, bisavós maternos e tios-avós (1908–2011)",
         "id":  "ana_maria_morais",
@@ -1680,7 +1764,7 @@
         "notes":  "Duplo parentesco: tia-avó paterna (irmã de Isaías) e bisavó materna de João Vítor (mãe de Maria Vieira da Silva). Doméstica; falecida aos 59 anos em 10/10/1967 (óbito 6YPG-4CS8 listando 12 filhos vivos, além de Domingos fal. 1947)."
     },
     {
-        "ordem_ancestral":  60,
+        "ordem_ancestral":  63,
         "generation":  8,
         "generationLabel":  "Geração 8 — Avós paternos, bisavós maternos e tios-avós (1908–2011)",
         "id":  "filomena_maria_moraes",
@@ -1708,7 +1792,7 @@
         "notes":  "Irmã de Isaías e Ana Maria (tia-avó paterna). Doméstica; casada em 30/07/1932 em Viçosa com José Domingues de Sousa (P9CF-ZVV, 1910-1990)."
     },
     {
-        "ordem_ancestral":  61,
+        "ordem_ancestral":  64,
         "generation":  8,
         "generationLabel":  "Geração 8 — Avós paternos, bisavós maternos e tios-avós (1908–2011)",
         "id":  "manoel_raimundo_moraes",
@@ -1721,22 +1805,22 @@
         "location":  "Lagoa dos Matias, Viçosa do Ceará, CE",
         "fatherId":  "raimundo_domingos",
         "motherId":  "maria_raimunda_moraes",
-        "spouseId":  null,
+        "spouseId":  "maria_araujo_moraes",
         "spouseIds":  [
-
+                          "maria_araujo_moraes"
                       ],
         "branch":  "Ramo Paterno-Materno (Juá dos Vieiras — Morais / Moraes)",
         "dualLineageNote":  null,
         "uncertain":  false,
         "status_confirmacao":  "confirmado",
         "nivel_confianca":  "alto",
-        "fonte":  "FamilySearch (6 fontes e 4 recordações)",
+        "fonte":  "Família (Assis Brandão) + FamilySearch (6 fontes e 4 recordações)",
         "familysearch_id":  "GHXF-SMR",
         "photo":  null,
-        "notes":  "Irmão de Isaías e Ana Maria (tio-avô paterno). Lavrador; sepultado no Cemitério São João Batista (Viçosa); casado em 11/10/1933 em Juá dos Vieira com Maria Araújo (GHXX-RN3, 1914-2002; 9 filhos)."
+        "notes":  "Irmão de Isaías e Ana Maria (tio-avô paterno). Lavrador; sepultado no Cemitério São João Batista (Viçosa); casado em 11/10/1933 em Juá dos Vieiras com Maria Araújo (GHXX-RN3, 1914–2002; 9 filhos). Avô de Assis Brandão e pai de Tio Zeca Moraes."
     },
     {
-        "ordem_ancestral":  62,
+        "ordem_ancestral":  65,
         "generation":  8,
         "generationLabel":  "Geração 8 — Avós paternos, bisavós maternos e tios-avós (1908–2011)",
         "id":  "luiz_domingues_morais",
@@ -1764,7 +1848,7 @@
         "notes":  "Irmão de Isaías e Ana Maria (tio-avô paterno). Agricultor; casado em 16/09/1942 em Juá dos Vieiras com Francisca Alves de Morais (PMS7-N3L, 1915-Falecida; filha Maria Helena de Morais P9N8-GXF)."
     },
     {
-        "ordem_ancestral":  63,
+        "ordem_ancestral":  66,
         "generation":  8,
         "generationLabel":  "Geração 8 — Avós paternos, bisavós maternos e tios-avós (1908–2011)",
         "id":  "joana_maria_morais",
@@ -1792,7 +1876,35 @@
         "notes":  "Irmã de Isaías e Ana Maria (tia-avó paterna). Prendas domésticas; casada em 22/12/1934 em Juá dos Vieiras com Francisco José Vieira (G3ZM-55M, 1909-2003; filha Justiniana Vieira de Morais GL9R-933)."
     },
     {
-        "ordem_ancestral":  64,
+        "ordem_ancestral":  67,
+        "generation":  8,
+        "generationLabel":  "Geração 8 — Avós paternos, bisavós maternos e tios-avós (1908–2011)",
+        "id":  "maria_araujo_moraes",
+        "name":  "Maria Araújo",
+        "gender":  "F",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "1914",
+        "death":  "2002",
+        "location":  "Juá dos Vieiras / Lagoa dos Matias, Viçosa do Ceará, CE",
+        "fatherId":  null,
+        "motherId":  null,
+        "spouseId":  "manoel_raimundo_moraes",
+        "spouseIds":  [
+                          "manoel_raimundo_moraes"
+                      ],
+        "branch":  "Ramo Paterno — Família de Manoel Raimundo (Lagoa dos Matias)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "FamilySearch (GHXX-RN3)",
+        "familysearch_id":  "GHXX-RN3",
+        "photo":  null,
+        "notes":  "Esposa de Manoel Raimundo de Moraes (casamento em 11/10/1933 em Juá dos Vieiras, Viçosa do Ceará; 9 filhos)."
+    },
+    {
+        "ordem_ancestral":  68,
         "generation":  8,
         "generationLabel":  "Geração 8 — Avós paternos, bisavós maternos e tios-avós (1908–2011)",
         "id":  "izaias_raimundo",
@@ -1821,7 +1933,7 @@
         "notes":  "Unificado no FamilySearch (PXC1-NW3 -\u003e GTR6-7DM, 3 fontes, ocupação lavrador). 1º casamento com Hilda Francisca de Oliveira (12/05/1950, fal. 03/1966) e 2º casamento com Terezinha Vieira de Carvalho."
     },
     {
-        "ordem_ancestral":  65,
+        "ordem_ancestral":  69,
         "generation":  8,
         "generationLabel":  "Geração 8 — Avós paternos, bisavós maternos e tios-avós (1908–2011)",
         "id":  "hilda_francisca_oliveira",
@@ -1849,7 +1961,7 @@
         "notes":  "1ª esposa de Isaías Raimundo de Morais (casamento em 12/05/1950 em Viçosa do Ceará; nascida em 25/03/1925 no Piauí; falecida em março de 1966 em Viçosa do Ceará). Pais no FamilySearch: João Antônio de Oliveira (GTRT-HM5) e Maria Francisca da Silva (GTRT-WYS)."
     },
     {
-        "ordem_ancestral":  66,
+        "ordem_ancestral":  70,
         "generation":  8,
         "generationLabel":  "Geração 8 — Avós paternos, bisavós maternos e tios-avós (1908–2011)",
         "id":  "raimundo_nonato_moraes",
@@ -1877,7 +1989,7 @@
         "notes":  "Irmão de Isaías e Ana Maria (tio-avô paterno). Agricultor; casado em 07/12/1949 em Viçosa com Tereza Alves Vieira (P9CJ-B44, nasc. 27/11/1929, filha de Tomaz Moraes da Silva e Maria Alves Vieira P9CV-YRZ)."
     },
     {
-        "ordem_ancestral":  67,
+        "ordem_ancestral":  71,
         "generation":  8,
         "generationLabel":  "Geração 8 — Avós paternos, bisavós maternos e tios-avós (1908–2011)",
         "id":  "joao_euclides_morais",
@@ -1905,7 +2017,7 @@
         "notes":  "Irmão de Isaías e Ana Maria (tio-avô paterno). Casado com Raimunda Pereira Araujo de Morais (P35Z-PZV; 8 filhos entre 1965 e 1975)."
     },
     {
-        "ordem_ancestral":  68,
+        "ordem_ancestral":  72,
         "generation":  8,
         "generationLabel":  "Geração 8 — Avós paternos, bisavós maternos e tios-avós (1908–2011)",
         "id":  "paulino_muniz_oliveira",
@@ -1933,7 +2045,7 @@
         "notes":  "Bisavô materno de João Vítor (esposo de Ana Maria de Morais; lavrador em Viçosa do Ceará; 5 certidões civis anexadas). Pista P32C-LYG sugere 1909-1987 (a confirmar na família)."
     },
     {
-        "ordem_ancestral":  69,
+        "ordem_ancestral":  73,
         "generation":  8,
         "generationLabel":  "Geração 8 — Avós paternos, bisavós maternos e tios-avós (1908–2011)",
         "id":  "terezinha_vieira",
@@ -1958,10 +2070,10 @@
         "fonte":  "Rascunho Tia Antônia + FamilySearch",
         "familysearch_id":  "PXC1-7H1",
         "photo":  null,
-        "notes":  "Esposa de Isaías Raimundo de Morais."
+        "notes":  "2ª esposa de Isaías Raimundo de Morais (mãe de 9 filhos)."
     },
     {
-        "ordem_ancestral":  70,
+        "ordem_ancestral":  74,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "manuel_paulino_morais",
@@ -1989,7 +2101,7 @@
         "notes":  "Irmão da avó materna Maria Vieira da Silva (tio-avô materno). Agricultor; casado em 03/09/1949 em Viçosa com Maria Lima; citado com 39 anos no óbito da mãe em 1967."
     },
     {
-        "ordem_ancestral":  71,
+        "ordem_ancestral":  75,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "francisco_muniz_oliveira",
@@ -2017,7 +2129,7 @@
         "notes":  "Irmão da avó materna Maria Vieira da Silva (tio-avô materno). Citado com 38 anos no óbito civil de Ana Maria de Morais em 14/10/1967."
     },
     {
-        "ordem_ancestral":  72,
+        "ordem_ancestral":  76,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "raimunda_muniz_oliveira",
@@ -2045,7 +2157,7 @@
         "notes":  "Irmã da avó materna Maria Vieira da Silva (tia-avó materna). Citada com 36 anos no óbito civil de Ana Maria de Morais em 14/10/1967."
     },
     {
-        "ordem_ancestral":  73,
+        "ordem_ancestral":  77,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "joao_muniz_oliveira",
@@ -2073,7 +2185,7 @@
         "notes":  "Irmão da avó materna Maria Vieira da Silva (tio-avô materno). Citado com 34 anos no óbito civil de Ana Maria de Morais em 14/10/1967."
     },
     {
-        "ordem_ancestral":  74,
+        "ordem_ancestral":  78,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "jose_muniz_oliveira",
@@ -2101,7 +2213,7 @@
         "notes":  "Irmão da avó materna Maria Vieira da Silva (tio-avô materno). Citado com 31 anos no óbito civil de Ana Maria de Morais em 14/10/1967."
     },
     {
-        "ordem_ancestral":  75,
+        "ordem_ancestral":  79,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "francisca_muniz_oliveira",
@@ -2129,7 +2241,7 @@
         "notes":  "Irmã da avó materna Maria Vieira da Silva (tia-avó materna). Citada com 30 anos no óbito civil de Ana Maria de Morais em 14/10/1967."
     },
     {
-        "ordem_ancestral":  76,
+        "ordem_ancestral":  80,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "maria_vieira_da_silva",
@@ -2157,7 +2269,7 @@
         "notes":  "Avó materna de João Vítor e Heloise (mãe de Osmarina). Filha de Ana Maria de Morais e Paulino Muniz de Oliveira, conectando o ramo materno ao paterno (prima-irmã de Raimundo Carvalho de Moraes). Nasc. c. 1939 (28 anos no óbito da mãe em 14/10/1967, onde consta como Maria Muniz de Oliveira); registro anterior citava Cocal, PI."
     },
     {
-        "ordem_ancestral":  77,
+        "ordem_ancestral":  81,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "sebastiana_muniz_oliveira",
@@ -2185,7 +2297,7 @@
         "notes":  "Irmã da avó materna Maria Vieira da Silva (tia-avó materna). Citada com 26 anos no óbito civil de Ana Maria de Morais em 14/10/1967."
     },
     {
-        "ordem_ancestral":  78,
+        "ordem_ancestral":  82,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "julia_muniz_oliveira",
@@ -2213,7 +2325,7 @@
         "notes":  "Irmã da avó materna Maria Vieira da Silva (tia-avó materna). Citada com 24 anos no óbito civil de Ana Maria de Morais em 14/10/1967."
     },
     {
-        "ordem_ancestral":  79,
+        "ordem_ancestral":  83,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "domingos_morais",
@@ -2241,7 +2353,7 @@
         "notes":  "Irmão da avó materna Maria Vieira da Silva (tio-avô materno), falecido na infância em 31/01/1947."
     },
     {
-        "ordem_ancestral":  80,
+        "ordem_ancestral":  84,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "josefa_muniz_oliveira",
@@ -2269,7 +2381,35 @@
         "notes":  "Irmã da avó materna Maria Vieira da Silva (tia-avó materna). Citada com 20 anos no óbito civil de Ana Maria de Morais em 14/10/1967."
     },
     {
-        "ordem_ancestral":  81,
+        "ordem_ancestral":  85,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "francisco_chagas_moraes",
+        "name":  "Francisco das Chagas de Moraes",
+        "gender":  "M",
+        "spelling":  "Moraes",
+        "cartorio_divergencia":  false,
+        "birth":  "02/10/1948",
+        "death":  "02/07/2006",
+        "location":  "Viçosa do Ceará / Sobral, CE",
+        "fatherId":  "manoel_raimundo_moraes",
+        "motherId":  "maria_araujo_moraes",
+        "spouseId":  null,
+        "spouseIds":  [
+
+                      ],
+        "branch":  "Ramo Paterno — Família de Manoel Raimundo (Lagoa dos Matias)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (Assis Brandão) + FamilySearch (GHXX-G1Q)",
+        "familysearch_id":  "GHXX-G1Q",
+        "photo":  null,
+        "notes":  "Filho de Manoel Raimundo de Moraes e Maria Araújo; pai de Francisco de Assis Brandão de Moraes (Assis Brandão). Sepultado no Cemitério São João Batista (Viçosa do Ceará)."
+    },
+    {
+        "ordem_ancestral":  86,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "joaquim_muniz_oliveira",
@@ -2297,7 +2437,7 @@
         "notes":  "Irmão da avó materna Maria Vieira da Silva (tio-avô materno). Citado com 18 anos no óbito civil de Ana Maria de Morais em 14/10/1967."
     },
     {
-        "ordem_ancestral":  82,
+        "ordem_ancestral":  87,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "raimundo_muniz_oliveira",
@@ -2325,14 +2465,14 @@
         "notes":  "Irmão da avó materna Maria Vieira da Silva (tio-avô materno). Citado com 17 anos no óbito civil de Ana Maria de Morais em 14/10/1967."
     },
     {
-        "ordem_ancestral":  83,
+        "ordem_ancestral":  88,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "raimundo_oliveira_morais",
         "name":  "Raimundo Oliveira de Morais",
         "gender":  "M",
         "spelling":  "Morais",
-        "cartorio_divergencia":  true,
+        "cartorio_divergencia":  false,
         "birth":  "07/01/1950",
         "death":  "25/09/2001",
         "location":  "Viçosa do Ceará, CE",
@@ -2347,17 +2487,17 @@
         "uncertain":  false,
         "status_confirmacao":  "confirmado",
         "nivel_confianca":  "alto",
-        "fonte":  "FamilySearch (GTR6-7DM; 1 fonte)",
+        "fonte":  "Família + FamilySearch (GTR6-7DM; 1 fonte)",
         "familysearch_id":  "GTRT-4FB",
         "photo":  null,
-        "notes":  "Filho do 1º casamento de Isaías com Hilda Francisca de Oliveira (meio-irmão de Raimundo Carvalho de Moraes e Antônia). Filha cadastrada no FamilySearch: Hilda Morais de Meneses (P35Z-DGD)."
+        "notes":  "Filho do 1º casamento de Isaías Raimundo de Morais com Hilda Francisca de Oliveira (meio-irmão de Raimundo Carvalho de Moraes). Filha cadastrada no FamilySearch: Hilda Morais de Meneses (P35Z-DGD)."
     },
     {
-        "ordem_ancestral":  84,
+        "ordem_ancestral":  89,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "raimundo_carvalho",
-        "name":  "Raimundo Carvalho de Moraes",
+        "name":  "Raimundo Carvalho de Moraes (Nonato)",
         "gender":  "M",
         "spelling":  "Moraes",
         "cartorio_divergencia":  true,
@@ -2378,10 +2518,10 @@
         "fonte":  "Família + FamilySearch",
         "familysearch_id":  "P7N3-SDV",
         "photo":  null,
-        "notes":  "Pai de João Vítor e Heloise; grafia Moraes."
+        "notes":  "Pai de João Vítor e Heloise (também chamado Raimundo Nonato na família); filho do 2º casamento de Isaías e Terezinha; grafia Moraes."
     },
     {
-        "ordem_ancestral":  85,
+        "ordem_ancestral":  90,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "antonia_carvalho",
@@ -2391,7 +2531,7 @@
         "cartorio_divergencia":  true,
         "birth":  "",
         "death":  "",
-        "location":  "",
+        "location":  "Viçosa do Ceará, CE",
         "fatherId":  "izaias_raimundo",
         "motherId":  "terezinha_vieira",
         "spouseId":  null,
@@ -2406,10 +2546,10 @@
         "fonte":  "Rascunho Tia Antônia + FamilySearch",
         "familysearch_id":  "PJT4-X3K",
         "photo":  null,
-        "notes":  "Tia Antônia (usuária Antonia5730 no FamilySearch), autora do desenho genealógico de referência."
+        "notes":  "Filha de Isaías e Terezinha; Tia Antônia (usuária Antonia5730 no FamilySearch), autora do desenho genealógico de referência."
     },
     {
-        "ordem_ancestral":  86,
+        "ordem_ancestral":  91,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
         "id":  "constantino_cardoso_silva",
@@ -2437,14 +2577,14 @@
         "notes":  "Avô materno de João Vítor e Heloise (pai de Osmarina; falecimento registrado em Viçosa do Ceará, CE)."
     },
     {
-        "ordem_ancestral":  87,
+        "ordem_ancestral":  92,
         "generation":  9,
         "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
-        "id":  "francisco_maria_moraes",
-        "name":  "Francisca Maria de Moraes (vínculo sob revisão)",
-        "gender":  "F",
-        "spelling":  "Moraes",
-        "cartorio_divergencia":  true,
+        "id":  "francisco_chagas_izaias",
+        "name":  "Francisco das Chagas (filho de Isaías e Hilda)",
+        "gender":  "M",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
         "birth":  "",
         "death":  "",
         "location":  "Viçosa do Ceará, CE",
@@ -2456,16 +2596,352 @@
                       ],
         "branch":  "Ramo Paterno — 1º Casamento de Isaías",
         "dualLineageNote":  null,
-        "uncertain":  true,
-        "status_confirmacao":  "a_confirmar",
-        "nivel_confianca":  "baixo",
-        "fonte":  "FamilySearch (6RT8-Y28Q - provável erro de anexação)",
-        "familysearch_id":  "PQX2-T8F",
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (João Vítor)",
+        "familysearch_id":  null,
         "photo":  null,
-        "notes":  "ALERTA DE AUDITORIA: no FamilySearch está como \u0027Francisco Maria de Moraes\u0027 (F) filha de Isaías e Hilda, mas a única fonte (óbito 6RT8-Y28Q de 1977) é de José Vieira de Morais (38 anos, nasc. c. 1939), filho de Feliciano José Vieira e Francisca Maria de Moraes, onde Isaías foi apenas testemunha/declarante. Aguardando confirmação do usuário para desvincular de Isaías e Hilda."
+        "notes":  "Filho do 1º casamento de Isaías Raimundo de Morais com Hilda Francisca de Oliveira (meio-irmão de Raimundo Carvalho de Moraes). Sobrenome completo e datas a complementar."
     },
     {
-        "ordem_ancestral":  88,
+        "ordem_ancestral":  93,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "joao_morais_izaias",
+        "name":  "João Morais",
+        "gender":  "M",
+        "spelling":  "Morais",
+        "cartorio_divergencia":  true,
+        "birth":  "",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  "izaias_raimundo",
+        "motherId":  "terezinha_vieira",
+        "spouseId":  null,
+        "spouseIds":  [
+
+                      ],
+        "branch":  "Ramo Paterno-Materno (Juá dos Vieiras — Morais / Moraes)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (João Vítor)",
+        "familysearch_id":  null,
+        "photo":  null,
+        "notes":  "Filho do 2º casamento de Isaías Raimundo de Morais com Terezinha Vieira de Carvalho (irmão de Raimundo Carvalho de Moraes / Nonato)."
+    },
+    {
+        "ordem_ancestral":  94,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "jose_izaias",
+        "name":  "José (filho de Isaías e Terezinha)",
+        "gender":  "M",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  "izaias_raimundo",
+        "motherId":  "terezinha_vieira",
+        "spouseId":  null,
+        "spouseIds":  [
+
+                      ],
+        "branch":  "Ramo Paterno-Materno (Juá dos Vieiras — Morais / Moraes)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (João Vítor)",
+        "familysearch_id":  null,
+        "photo":  null,
+        "notes":  "Filho do 2º casamento de Isaías Raimundo de Morais com Terezinha Vieira de Carvalho (irmão de Raimundo Carvalho de Moraes / Nonato). Sobrenome completo e datas a complementar."
+    },
+    {
+        "ordem_ancestral":  95,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "jose_araujo_moraes",
+        "name":  "José Araújo de Moraes (Tio Zeca Moraes)",
+        "gender":  "M",
+        "spelling":  "Moraes",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "21/12/2009",
+        "location":  "Lagoa dos Matias, Padre Vieira, Viçosa do Ceará, CE",
+        "fatherId":  "manoel_raimundo_moraes",
+        "motherId":  "maria_araujo_moraes",
+        "spouseId":  "maria_alice_izaias",
+        "spouseIds":  [
+                          "maria_alice_izaias"
+                      ],
+        "branch":  "Ramo Paterno — Família de Manoel Raimundo (Lagoa dos Matias)",
+        "dualLineageNote":  "Casamento entre primos de 1º grau: Maria Alice (filha de Isaías) e José Araújo / Tio Zeca Moraes (filho de Manoel Raimundo)",
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (Assis Brandão) + FamilySearch (GHXF-8CJ)",
+        "familysearch_id":  "GHXF-8CJ",
+        "photo":  null,
+        "notes":  "Filho de Manoel Raimundo de Moraes e Maria Araújo; conhecido como \u0027Tio Zeca Moraes\u0027, da Lagoa dos Matias (Padre Vieira). Casado com a prima-irmã Maria Alice (filha do 1º casamento de Isaías e Hilda)."
+    },
+    {
+        "ordem_ancestral":  96,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "jose_maria_izaias",
+        "name":  "José Maria",
+        "gender":  "M",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  "izaias_raimundo",
+        "motherId":  "hilda_francisca_oliveira",
+        "spouseId":  null,
+        "spouseIds":  [
+
+                      ],
+        "branch":  "Ramo Paterno — 1º Casamento de Isaías",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (João Vítor)",
+        "familysearch_id":  null,
+        "photo":  null,
+        "notes":  "Filho do 1º casamento de Isaías Raimundo de Morais com Hilda Francisca de Oliveira (meio-irmão de Raimundo Carvalho de Moraes). Sobrenome completo e datas a complementar."
+    },
+    {
+        "ordem_ancestral":  97,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "luciano_izaias",
+        "name":  "Luciano",
+        "gender":  "M",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  "izaias_raimundo",
+        "motherId":  "terezinha_vieira",
+        "spouseId":  null,
+        "spouseIds":  [
+
+                      ],
+        "branch":  "Ramo Paterno-Materno (Juá dos Vieiras — Morais / Moraes)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (João Vítor)",
+        "familysearch_id":  null,
+        "photo":  null,
+        "notes":  "Filho do 2º casamento de Isaías Raimundo de Morais com Terezinha Vieira de Carvalho (irmão de Raimundo Carvalho de Moraes / Nonato). Sobrenome completo e datas a complementar."
+    },
+    {
+        "ordem_ancestral":  98,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "margarida_izaias",
+        "name":  "Margarida",
+        "gender":  "F",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  "izaias_raimundo",
+        "motherId":  "terezinha_vieira",
+        "spouseId":  null,
+        "spouseIds":  [
+
+                      ],
+        "branch":  "Ramo Paterno-Materno (Juá dos Vieiras — Morais / Moraes)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (João Vítor)",
+        "familysearch_id":  null,
+        "photo":  null,
+        "notes":  "Filha do 2º casamento de Isaías Raimundo de Morais com Terezinha Vieira de Carvalho (irmã de Raimundo Carvalho de Moraes / Nonato). Sobrenome completo e datas a complementar."
+    },
+    {
+        "ordem_ancestral":  99,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "maria_izaias",
+        "name":  "Maria (filha de Isaías e Terezinha)",
+        "gender":  "F",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  "izaias_raimundo",
+        "motherId":  "terezinha_vieira",
+        "spouseId":  null,
+        "spouseIds":  [
+
+                      ],
+        "branch":  "Ramo Paterno-Materno (Juá dos Vieiras — Morais / Moraes)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (João Vítor)",
+        "familysearch_id":  null,
+        "photo":  null,
+        "notes":  "Filha do 2º casamento de Isaías Raimundo de Morais com Terezinha Vieira de Carvalho (irmã de Raimundo Carvalho de Moraes / Nonato). Sobrenome completo e datas a complementar."
+    },
+    {
+        "ordem_ancestral":  100,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "maria_alice_izaias",
+        "name":  "Maria Alice",
+        "gender":  "F",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  "izaias_raimundo",
+        "motherId":  "hilda_francisca_oliveira",
+        "spouseId":  "jose_araujo_moraes",
+        "spouseIds":  [
+                          "jose_araujo_moraes"
+                      ],
+        "branch":  "Ramo Paterno — 1º Casamento de Isaías",
+        "dualLineageNote":  "Casamento entre primos de 1º grau: Maria Alice (filha de Isaías) e José Araújo / Tio Zeca Moraes (filho de Manoel Raimundo)",
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (João Vítor + Assis Brandão)",
+        "familysearch_id":  null,
+        "photo":  null,
+        "notes":  "Filha do 1º casamento de Isaías Raimundo de Morais com Hilda Francisca de Oliveira (meia-irmã de Raimundo Carvalho de Moraes). Casada com o primo-irmão José Araújo de Moraes (\u0027Tio Zeca Moraes\u0027), da Lagoa dos Matias (Padre Vieira)."
+    },
+    {
+        "ordem_ancestral":  101,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "maria_jose_izaias",
+        "name":  "Maria José",
+        "gender":  "F",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  "izaias_raimundo",
+        "motherId":  "hilda_francisca_oliveira",
+        "spouseId":  null,
+        "spouseIds":  [
+
+                      ],
+        "branch":  "Ramo Paterno — 1º Casamento de Isaías",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (João Vítor)",
+        "familysearch_id":  null,
+        "photo":  null,
+        "notes":  "Filha do 1º casamento de Isaías Raimundo de Morais com Hilda Francisca de Oliveira (meia-irmã de Raimundo Carvalho de Moraes). Sobrenome completo e datas a complementar."
+    },
+    {
+        "ordem_ancestral":  102,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "rosa_izaias",
+        "name":  "Rosa",
+        "gender":  "F",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  "izaias_raimundo",
+        "motherId":  "terezinha_vieira",
+        "spouseId":  null,
+        "spouseIds":  [
+
+                      ],
+        "branch":  "Ramo Paterno-Materno (Juá dos Vieiras — Morais / Moraes)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (João Vítor)",
+        "familysearch_id":  null,
+        "photo":  null,
+        "notes":  "Filha do 2º casamento de Isaías Raimundo de Morais com Terezinha Vieira de Carvalho (irmã de Raimundo Carvalho de Moraes / Nonato). Sobrenome completo e datas a complementar."
+    },
+    {
+        "ordem_ancestral":  103,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "terezinha_izaias",
+        "name":  "Terezinha (filha de Isaías e Hilda)",
+        "gender":  "F",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  "izaias_raimundo",
+        "motherId":  "hilda_francisca_oliveira",
+        "spouseId":  null,
+        "spouseIds":  [
+
+                      ],
+        "branch":  "Ramo Paterno — 1º Casamento de Isaías",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (João Vítor)",
+        "familysearch_id":  null,
+        "photo":  null,
+        "notes":  "Filha do 1º casamento de Isaías Raimundo de Morais com Hilda Francisca de Oliveira (meia-irmã de Raimundo Carvalho de Moraes). Sobrenome completo e datas a complementar."
+    },
+    {
+        "ordem_ancestral":  104,
+        "generation":  9,
+        "generationLabel":  "Geração 9 — Pais (lado paterno), avós maternos e tios (1928–2001)",
+        "id":  "valdemir_izaias",
+        "name":  "Valdemir",
+        "gender":  "M",
+        "spelling":  "Outro",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "",
+        "location":  "Viçosa do Ceará, CE",
+        "fatherId":  "izaias_raimundo",
+        "motherId":  "terezinha_vieira",
+        "spouseId":  null,
+        "spouseIds":  [
+
+                      ],
+        "branch":  "Ramo Paterno-Materno (Juá dos Vieiras — Morais / Moraes)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Família (João Vítor)",
+        "familysearch_id":  null,
+        "photo":  null,
+        "notes":  "Filho do 2º casamento de Isaías Raimundo de Morais com Terezinha Vieira de Carvalho (irmão de Raimundo Carvalho de Moraes / Nonato). Sobrenome completo e datas a complementar."
+    },
+    {
+        "ordem_ancestral":  105,
         "generation":  10,
         "generationLabel":  "Geração 10 — Mãe (linha materna de Ana Maria, 1981)",
         "id":  "osmarina",
@@ -2493,7 +2969,35 @@
         "notes":  "Mãe de João Vítor e Heloise. Nota: no FamilySearch o nome está com \u0027Vieira da Silva\u0027 duplicado no final."
     },
     {
-        "ordem_ancestral":  89,
+        "ordem_ancestral":  106,
+        "generation":  10,
+        "generationLabel":  "Geração 10 — Mãe (linha materna de Ana Maria, 1981)",
+        "id":  "assis_brandao_moraes",
+        "name":  "Francisco de Assis Brandão de Moraes (Assis Brandão)",
+        "gender":  "M",
+        "spelling":  "Moraes",
+        "cartorio_divergencia":  false,
+        "birth":  "",
+        "death":  "",
+        "location":  "Ceará, Brasil",
+        "fatherId":  "francisco_chagas_moraes",
+        "motherId":  null,
+        "spouseId":  null,
+        "spouseIds":  [
+
+                      ],
+        "branch":  "Ramo Paterno — Família de Manoel Raimundo (Lagoa dos Matias)",
+        "dualLineageNote":  null,
+        "uncertain":  false,
+        "status_confirmacao":  "confirmado",
+        "nivel_confianca":  "alto",
+        "fonte":  "Contato direto por e-mail + FamilySearch (GHXX-X7P)",
+        "familysearch_id":  "GHXX-X7P",
+        "photo":  null,
+        "notes":  "Filho de Francisco das Chagas de Moraes e neto de Manoel Raimundo de Moraes; primo-irmão do pai de João Vítor em 2º grau / primo segundo de Osmarina e pesquisador da família no FamilySearch."
+    },
+    {
+        "ordem_ancestral":  107,
         "generation":  11,
         "generationLabel":  "Geração 11 — Geração atual: João Vítor (2002) e Heloise (2010)",
         "id":  "joao_vitor",
@@ -2521,7 +3025,7 @@
         "notes":  "Grafia Moraes."
     },
     {
-        "ordem_ancestral":  90,
+        "ordem_ancestral":  108,
         "generation":  11,
         "generationLabel":  "Geração 11 — Geração atual: João Vítor (2002) e Heloise (2010)",
         "id":  "heloise_silva",
