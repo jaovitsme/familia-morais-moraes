@@ -129,6 +129,16 @@
     return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
   }
 
+  function cleanSheetDate(val) {
+    const s = String(val || '').trim();
+    const m = s.match(/^(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{1,2})\s+(\d{4})\b/i);
+    if (!m) return s;
+    const months = { jan: '01', feb: '02', mar: '03', apr: '04', may: '05', jun: '06', jul: '07', aug: '08', sep: '09', oct: '10', nov: '11', dec: '12' };
+    const mm = months[m[1].toLowerCase()] || '01';
+    const dd = m[2].padStart(2, '0');
+    return `${dd}/${mm}/${m[3]}`;
+  }
+
   function extractYear(dateStr) {
     const m = String(dateStr || '').match(/(\d{4})/);
     return m ? parseInt(m[1], 10) : 9999;
@@ -273,6 +283,8 @@
 
     const minG = Math.min(...Array.from(gen.values()));
     members.forEach((m) => {
+      m.birth = cleanSheetDate(m.birth);
+      m.death = cleanSheetDate(m.death);
       m.generation = gen.get(m.id) - minG;
       m.spelling = detectSpelling(m);
       m.cartorio_divergencia = false;
