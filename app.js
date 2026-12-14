@@ -52,25 +52,25 @@
       kicker: 'Capítulo 7 &bull; Século XIX (1841 a 1900)',
       title: 'Raízes firmadas em Viçosa do Ceará',
       story:
-        'Em Viçosa do Ceará, <strong>Joaquim Vieira Passos (1845)</strong> e <strong>Josefa Gomes de Oliveira (1841)</strong> constroem uma grande família (14 filhos no FamilySearch). No mesmo cenário cearense vivem <strong>Manoel Vieira Passos (1900–1976)</strong> com <strong>Maria Alves Vieira</strong>, <strong>Raimundo Martins de Carvalho</strong> com <strong>Maria Antonia da Conceição</strong>, e o tronco dos <strong>Morais / Moraes</strong> (com o pai de Maria Raimunda anotado no rascunho da Tia Antônia).'
+        'Em Viçosa do Ceará, <strong>Joaquim Vieira Passos (1845)</strong> e <strong>Josefa Gomes de Oliveira (1841)</strong> formam um grande núcleo familiar (no Inventário de 1900 de Ignácio Gomes de Oliveira constam 12 filhos de Josefa nascidos entre 1864 e 1877). Na mesma geração vive o casal que trouxe o sobrenome <strong>Morais / Moraes</strong> à família: <strong>João Vieira de Moraes</strong> e <strong>Raimunda Francisca da Silva (c. 1856)</strong>, além de <strong>Manoel Vieira Passos (1900–1976)</strong> com <strong>Maria Alves Vieira</strong> e <strong>Raimundo Martins de Carvalho</strong> com <strong>Maria Antonia da Conceição</strong>.'
     },
     7: {
       kicker: 'Capítulo 8 &bull; Virada do século XX (1879 a 1950)',
       title: 'Juá dos Vieiras: o coração da família Morais / Moraes',
       story:
-        'O agricultor <strong>Raimundo Domingues de Sousa (21/02/1879 – 29/06/1950)</strong> casa-se com <strong>Maria Raimunda de Moraes</strong> em <strong>Juá dos Vieiras</strong>. No outro lado paterno, <strong>João Raimundo de Carvalho</strong> e <strong>Vitória Alves Vieira</strong> formam o lar onde nasceria a avó <strong>Terezinha</strong>.'
+        'O agricultor <strong>Raimundo Domingues de Sousa (21/02/1879 – 29/06/1950)</strong> casa-se com <strong>Maria Raimunda de Moraes</strong> em <strong>Juá dos Vieiras</strong> (unindo os Vieira Passos aos Moraes de João Vieira de Moraes). No outro lado paterno, <strong>João Raimundo de Carvalho</strong> e <strong>Vitória Alves Vieira</strong> formam o lar onde nasceria a avó <strong>Terezinha</strong>.'
     },
     8: {
       kicker: 'Capítulo 9 &bull; Século XX (1908 a 2011)',
       title: 'Oito irmãos, duas grafias no cartório e o elo entre pai e mãe',
       story:
-        'Entre 1908 e 1946 nascem os oito filhos de Raimundo e Maria Raimunda: cinco registrados como <strong>Morais</strong> e três como <strong>Moraes</strong>. Aqui nasce o grande laço que une seus dois lados: <strong>Isaías Raimundo de Morais (1924–2011)</strong>, seu avô paterno (casado primeiro com <strong>Hilda Francisca de Oliveira</strong> e depois com <strong>Terezinha Vieira de Carvalho</strong>), e sua irmã mais velha <strong>Ana Maria de Morais (1908–1967)</strong>, sua bisavó materna (casada com <strong>Paulino Muniz de Oliveira</strong>).'
+        'Entre 1908 e 1946 nascem os oito filhos de Raimundo e Maria Raimunda: cinco registrados como <strong>Morais</strong> e três como <strong>Moraes</strong>. Aqui nasce o grande laço que une os dois lados da árvore: <strong>Isaías Raimundo de Morais (1924–2011)</strong> (casado primeiro com <strong>Hilda Francisca de Oliveira</strong> e depois com <strong>Terezinha Vieira de Carvalho</strong>), sua irmã <strong>Ana Maria de Morais (1908–1967)</strong> (casada com <strong>Paulino Muniz de Oliveira</strong>) e seu irmão <strong>Manoel Raimundo de Moraes (1911–1988)</strong> (casado com <strong>Maria Araújo</strong>, na Lagoa dos Matias).'
     },
     9: {
-      kicker: 'Capítulo 10 &bull; Século XX (1928 a 2001)',
-      title: 'Primos-irmãos, a memória da Tia Antônia e os avós maternos',
+      kicker: 'Capítulo 10 &bull; Século XX (1928 a 2009)',
+      title: 'As grandes famílias de Isaías, Ana Maria e Manoel Raimundo',
       story:
-        'Do lar de Isaías e Terezinha nascem <strong>Antônia Carvalho de Morais</strong> (Tia Antônia, autora do desenho que originou esta árvore) e seu pai <strong>Raimundo Carvalho de Moraes (1977)</strong>, além do meio-irmão <strong>Raimundo Oliveira de Morais (1950–2001)</strong>. Da família de Ana Maria e Paulino (13 filhos) nasce <strong>Maria Vieira da Silva (c. 1939)</strong>, prima-irmã do seu pai, que se casa com <strong>Constantino Cardoso Silva</strong>.'
+        'O avô <strong>Isaías</strong> teve <strong>15 filhos</strong>: seis do 1º casamento com <strong>Hilda</strong> (<em>Maria José, Maria Alice, José Maria, Terezinha, Francisco das Chagas e Raimundo Oliveira</em>) e nove do 2º casamento com <strong>Terezinha</strong> (<em>João Morais, Antônia — autora do desenho original —, Valdemir, Margarida, Maria, José, Raimundo Nonato/Carvalho, Rosa e Luciano</em>). Os ramos voltam a se encontrar quando <strong>Maria Alice</strong> se casa com o primo-irmão <strong>José Araújo de Moraes ("Tio Zeca Moraes")</strong>, filho de Manoel Raimundo, e quando <strong>Maria Vieira da Silva</strong> (filha de Ana Maria e Paulino) forma lar com <strong>Constantino Cardoso Silva</strong>.'
     },
     10: {
       kicker: 'Capítulo 11 &bull; Final do século XX (1981)',
